@@ -1,55 +1,24 @@
-# Channels TV — Website
+# Channels TV
 
-A responsive, static product website for Channels TV. This repository hosts the public landing page and documentation only.
+Channels TV is a self-hosted digital signage and channel display system that turns screens across a local network into customizable TV channels.
 
-**The Channels TV application is a separate Python server** that runs on a PC or server on the customer's local network. GitHub Pages does not host the TV server, uploaded media, admin panel, or customer data.
+Designed for businesses and shared spaces, Channels TV lets you manage what appears on each screen from a centralized web-based admin panel. Create channels, organize video playlists, upload media, and connect multiple displays—each screen can show the channel that best fits its purpose.
 
-## Live website
+## Key capabilities
 
-After GitHub Pages is enabled, the site will be available at:
+- **Custom channel guide:** Give viewers a familiar TV-style way to browse available channels.
+- **Multiple screens:** Display different channels on TVs connected to the same local network.
+- **Content management:** Organize channels, upload videos, and build playlists through the admin panel.
+- **Protected administration:** Manage your system through a secured administrative interface.
+- **Local-first operation:** Run the Channels TV server on your own compatible PC or server, with playback delivered over your local network.
+- **Flexible deployment options:** Choose software for your existing hardware, installation and configuration assistance, or a complete hardware package.
 
-https://sosaramosalexis.github.io/Channels-TV/
+## Built for business spaces
 
-## Deploy with GitHub Pages
+Channels TV is suited to restaurants, cafés, waiting rooms, lobbies, gyms, dealerships, and other environments where screens can share useful information, promotions, menus, announcements, or entertainment.
 
-This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
+## Ownership and support
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow deploys the static site after changes are pushed to `main`.
-4. Check the **Actions** tab for the deployment status.
+Channels TV is offered as a one-time software purchase, with optional installation, hardware, and ongoing maintenance services available by request.
 
-No build tools, package manager, or backend are required.
-
-## Project structure
-
-```
-.
-├── index.html
-├── assets/
-│   ├── css/style.css
-│   └── js/main.js
-├── .github/workflows/pages.yml
-└── README.md
-```
-
-## Customize before launch
-
-- Replace `YOUR-EMAIL@example.com` in the quote button's mailto link in `index.html`.
-- Replace the illustrative interface previews with real product screenshots when available.
-- Add final licensing, download, and support links when those details are ready.
-- Review product capability descriptions against the released Channels TV server before publishing claims as final.
-
-## Product overview
-
-Channels TV is designed as a self-hosted local-network channel display system:
-- A channel guide at the server's root URL.
-- Direct channel pages such as `/c/menu` and `/c/lobby`.
-- A protected web admin for channels, video uploads, playlists, connected screens and settings.
-- Local playback without a cloud service requirement.
-
-Recommended video format: MP4 with H.264 video and AAC audio. Smart TV browsers may block autoplay with sound; the Play control is the fallback.
-
-## License
-
-Add the product's chosen software and website license before public distribution.
+**Channels TV — Your screens. Your channels.**
