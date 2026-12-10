@@ -1,5 +1,10 @@
 # Channels TV
 
+**Live website:** https://sosaramosalexis.github.io/Channels-TV/
+
+[Open Channels TV](https://sosaramosalexis.github.io/Channels-TV/)
+
+
 Channels TV is a self-hosted digital signage and channel display system that turns screens across a local network into customizable TV channels.
 
 Designed for businesses and shared spaces, Channels TV lets you manage what appears on each screen from a centralized web-based admin panel. Create channels, organize video playlists, upload media, and connect multiple displays—each screen can show the channel that best fits its purpose.
