@@ -22,7 +22,7 @@
       <a class="nav-cta" href="#quote">Solicitar cotización <span>↗</span></a>
     </nav>
     <div class="nav-controls">
-      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Idioma actual: español">ES</button>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     </div>
   </div>
@@ -127,8 +127,8 @@ document.documentElement.lang=lang;
 document.title=lang==='es'?'Channels TV — Tus pantallas. Tus canales.':originalTitle;
 document.querySelector('meta[name="description"]').content=lang==='es'?'Convierte televisores en canales digitales locales. Administra pantallas, listas y contenido desde tu propio servidor y red local.':originalDescription;
 const btn=document.getElementById('lang-toggle');
-btn.textContent=lang==='es'?'EN':'ES';
-btn.setAttribute('aria-label',lang==='es'?'Switch to English':'Cambiar a español');
+btn.textContent=lang==='es'?'ES':'EN';
+btn.setAttribute('aria-label',lang==='es'?'Idioma actual: español':'Current language: English');
 try{localStorage.setItem('channels-tv-language',lang)}catch(e){}
 }
 let lang='es';try{lang=localStorage.getItem('channels-tv-language')||'es'}catch(e){}
