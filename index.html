@@ -11,17 +11,20 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script defer src="assets/js/main.js"></script>
-<style>.lang-toggle{border:1px solid rgba(242,196,91,.55);background:transparent;color:var(--gold);font:600 11px var(--mono);letter-spacing:.08em;padding:10px 13px;cursor:pointer;border-radius:2px;transition:background .2s,color .2s}.lang-toggle:hover{background:var(--gold);color:#17294a}@media(max-width:680px){.lang-toggle{align-self:flex-start}}</style></head>
+<style>.nav-controls{display:flex;align-items:center;gap:10px;flex-shrink:0}.lang-toggle{border:1px solid rgba(242,196,91,.65);background:transparent;color:var(--gold);font:600 11px var(--mono);letter-spacing:.08em;padding:10px 13px;cursor:pointer;border-radius:3px;transition:background .2s,color .2s;min-width:42px}.lang-toggle:hover{background:var(--gold);color:#17294a}@media(max-width:680px){.nav-controls{gap:8px}.lang-toggle{padding:9px 11px}.menu-toggle{margin:0}}</style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#top" aria-label="Channels TV home"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="9" width="30" height="23" rx="5"/><path d="M13 5 20 10 27 5M14 20h12M20 14v12"/></svg></span><span>CHANNELS<span class="brand-light"> TV</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#how">How it works</a><a href="#features">Features</a><a href="#preview">Preview</a><a href="#setup">Setup</a>
-      <a class="nav-cta" href="#quote">Solicitar cotización <span>↗</span></a><button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
+      <a class="nav-cta" href="#quote">Solicitar cotización <span>↗</span></a>
     </nav>
+    <div class="nav-controls">
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">EN</button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </div>
 </header>
 <main id="main">
