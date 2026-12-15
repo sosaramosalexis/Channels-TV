@@ -1,13 +1,21 @@
 # Channels TV
 
-**Live website:** https://sosaramosalexis.github.io/Channels-TV/
+**Product website:** https://sosaramosalexis.github.io/Channels-TV/
 
 [Open Channels TV](https://sosaramosalexis.github.io/Channels-TV/)
 
+Channels TV is a self-hosted TV guide and digital signage server that turns screens across a local network into customizable channels. Manage channels, video playlists, uploaded media, and connected displays from a protected browser-based administration panel.
 
-Channels TV is a self-hosted digital signage and channel display system that turns screens across a local network into customizable TV channels.
+## Built with Rust
 
-Designed for businesses and shared spaces, Channels TV lets you manage what appears on each screen from a centralized web-based admin panel. Create channels, organize video playlists, upload media, and connect multiple displays—each screen can show the channel that best fits its purpose.
+The Channels TV server and core application are developed in **Rust** and packaged as a native application. The Rust service hosts the browser-based interface locally, so TVs and other devices can connect through a web browser without installing a client app on every screen.
+
+## Deployment options
+
+- **Windows:** Install Channels TV on a Windows PC or server. It runs as a Windows service in the background and can start automatically with Windows.
+- **Ubuntu:** Install the native Rust server on an Ubuntu machine. It runs as a managed systemd service and can start automatically at boot.
+
+Both options let you host Channels TV on hardware you own and manage the displays through your local network.
 
 ## Key capabilities
 
@@ -16,7 +24,7 @@ Designed for businesses and shared spaces, Channels TV lets you manage what appe
 - **Content management:** Organize channels, upload videos, and build playlists through the admin panel.
 - **Protected administration:** Manage your system through a secured administrative interface.
 - **Local-first operation:** Run the Channels TV server on your own compatible PC or server, with playback delivered over your local network.
-- **Flexible deployment options:** Choose software for your existing hardware, installation and configuration assistance, or a complete hardware package.
+- **Flexible deployment:** Choose a Windows service installation or an Ubuntu systemd server installation.
 
 ## Works locally—even when the internet is down
 
