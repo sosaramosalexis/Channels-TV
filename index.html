@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#081426">
-  <meta name="description" content="Convierte televisores en canales digitales locales. Administra pantallas, listas y contenido desde tu propio servidor y red local.">
-  <title>Channels TV — Tus pantallas. Tus canales.</title>
+  <meta name="description" content="Servidor de canales desarrollado en Rust para Windows y Ubuntu. Administra pantallas, listas y contenido desde tu propio servidor y red local.">
+  <title>Channels TV — Servidor Rust para Windows y Ubuntu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -124,8 +124,8 @@ while(node=walker.nextNode()){
  }
 }
 document.documentElement.lang=lang;
-document.title=lang==='es'?'Channels TV — Tus pantallas. Tus canales.':originalTitle;
-document.querySelector('meta[name="description"]').content=lang==='es'?'Convierte televisores en canales digitales locales. Administra pantallas, listas y contenido desde tu propio servidor y red local.':originalDescription;
+document.title=lang==='es'?'Channels TV — Servidor Rust para Windows y Ubuntu':originalTitle;
+document.querySelector('meta[name="description"]').content=lang==='es'?'Servidor de canales desarrollado en Rust para Windows y Ubuntu. Administra pantallas, listas y contenido desde tu propio servidor y red local.':originalDescription;
 const btn=document.getElementById('lang-toggle');
 btn.textContent=lang==='es'?'ES':'EN';
 btn.setAttribute('aria-label',lang==='es'?'Idioma actual: español':'Current language: English');
